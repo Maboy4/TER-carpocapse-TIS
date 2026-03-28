@@ -1,0 +1,7 @@
+# Ignorer tout sauf les fichiers du projet TER
+*
+!.gitignore
+!README.md
+!TER_carpo.py
+!TER PDF.pdf
+!TER_PDF_1.pdf
